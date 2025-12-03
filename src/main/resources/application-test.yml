@@ -1,0 +1,9 @@
+spring:
+  cloud:
+    azure:
+      keyvault:
+        secret:
+          enabled: false
+
+db:
+  password: test-secret-123

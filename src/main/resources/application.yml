@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: pr6-sast-keyvault
+
+  cloud:
+    azure:
+      keyvault:
+        secret:
+          enabled: false
+
+server:
+  port: 8081
